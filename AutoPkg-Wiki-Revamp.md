@@ -1,0 +1,1 @@
+This wiki is meant to be a rewrite (mostly) from scratch of the current AutoPkg wiki based on the content developed by Elliot Jordan and myself. It is a work in progress.
